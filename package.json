@@ -1,0 +1,19 @@
+{
+	"name": "notion-google-login",
+	"module": "index.ts",
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.1",
+		"@types/bun": "latest",
+		"typescript": "^5"
+	},
+	"scripts": {
+		"postinstall": "bunx playwright install chromium",
+		"notion:login": "bun run src/notion-google-login.ts"
+	},
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"@playwright/test": "^1.61.1",
+		"dotenv": "^17.4.2"
+	}
+}
