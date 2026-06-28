@@ -17,9 +17,9 @@ const context = await browser.newContext({
 
 const page = await context.newPage();
 
-console.log(`> Open Notion's login page: https://app.notion.com/login`);
+console.log(`> Open Notion's login page: ${config.auth.googleLogin.url}`);
 
-await page.goto('https://app.notion.com/login', {
+await page.goto(config.auth.googleLogin.url, {
   waitUntil: 'domcontentloaded'
 });
 

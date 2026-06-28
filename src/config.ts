@@ -8,6 +8,7 @@ dotenv.config({
 export default {
   auth: {
     googleLogin: {
+      url: 'https://app.notion.com/login',
       email: process.env.GOOGLE_EMAIL ?? '',
       password: process.env.GOOGLE_EMAIL_PASSWORD ?? ''
     }
